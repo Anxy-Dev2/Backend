@@ -11,10 +11,10 @@ app = Flask(__name__)
 # this can not get your session ticket or else servers wont work.
 # you can generate it yourself after it grabs your customid
 # this is for unity btw. all you gotta do is replace playfabapi.com in the metadata with your backend url without https://
-DISCORD_WEBHOOK = "webhook url here"
-PLAYFAB_TITLE = "playfab title id here"
-PHOTON_REALTIME = "realtime id" # this isint needed but if you want the info to be viewable by link then do this
-PHOTON_VOICE = "voice id"    # this isint needed but if you want the info to be viewable by link then do this
+DISCORD_WEBHOOK = "https://discord.com/api/webhooks/1500690439731413018/Qc_BfKZMCcv-oRGSADZ3OD-8w24HQaRBLBp5NNbO-SwS_dT0d-eVa33aPtGHNPZ23T95"
+PLAYFAB_TITLE = "EA8B6"
+PHOTON_REALTIME = "4273822d-b5e3-41bb-9653-bd0ff94e3941" # this isint needed but if you want the info to be viewable by link then do this
+PHOTON_VOICE = "69daab1c-4da4-49b2-9d50-e0781a8eb970"    # this isint needed but if you want the info to be viewable by link then do this
 PHOTON_VERSION = "version id" # this isint needed but if you want the info to be viewable by link then do this
 PHOTON_REGIONS = ["us", "usw", "eu"] # this isint needed but if you want the info to be viewable by link then do this
 SESSION_TICKETS = {}
